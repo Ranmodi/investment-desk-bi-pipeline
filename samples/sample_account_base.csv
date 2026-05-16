@@ -1,0 +1,4 @@
+Conta,Nome Cliente,Tipo Cliente,Assessor,E-mail Assessor,Ativo
+000001,Example Client One,PF,Advisor One,advisor.one@example.com,true
+000002,Example Client Two,PJ,Advisor Two,advisor.two@example.com,true
+000003,Example Client Three,PF,Advisor One,advisor.one@example.com,true
